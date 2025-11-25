@@ -23,7 +23,7 @@ This version includes sound effects, ghost AI, power pellets, multiple lives, an
 ## ⚙️ Install Dependencies
 Open your terminal or command prompt and run:
 
-```bash
+
 pip install pygame
 
 ## ▶️ How to Run
@@ -31,7 +31,7 @@ pip install pygame
 2. Open your terminal in the folder containing the file.  
 3. Run the following command:
 
-```bash
+
 python pacman.py
 
 
@@ -47,13 +47,13 @@ python pacman.py
 You can convert this script into a standalone `.exe` file that runs on computers without Python installed using **PyInstaller**.
 
 ### 1. Install PyInstaller
-```bash
+
 pip install pyinstaller
 
 ### 2. Build the EXE
 Run the following command in your terminal:
 
-```bash
+
 pyinstaller --onefile --windowed --name="PacMan" pacman.py
 
 - **--onefile**: Bundles everything into a single `.exe` file  
